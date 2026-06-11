@@ -12,7 +12,7 @@ Output will be saved to `output.txt`. The console will confirm when the file has
  
 ## What This Script Does
  
-[Write 2-3 sentences describing what your script does in plain English.]
+This script reads a CSV file of NYC 311 service requests from January through April 2024 and generates a summary report. It counts open requests, identifies the most common complaint type, and breaks down the total number of requests submitted per borough.
  
 ## Dependencies
  
@@ -20,4 +20,4 @@ This script uses only Python's built-in libraries: `csv`.
  
 ## Notes
  
-[Optional: anything you want to flag about your approach or assumptions.]
+Borough counts are sorted alphabetically using Python's built-in `sorted()`. The most common complaint type is found using `max()` with a lambda key on the counts dictionary.
